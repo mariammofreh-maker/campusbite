@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart | CampusBite</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="common.js" defer>
+</script>
+  <script src="cart.js" defer>
+</script>
+</head>
+<body data-page="cart">
+<!-- Feature owner assignment: Omar Khalil / 19002841. AI-assisted starter; review and credit actual work. -->
+<div class="app">
+<header class="page-header">
+<a class="back" href="index.html">‹</a>
+<h1>Your cart</h1>
+</header>
+<main>
+<div id="cart-items">
+</div>
+<section id="checkout" hidden>
+<div class="card">
+<label for="address">Deliver to</label>
+<input id="address" value="GIU Campus" aria-label="Delivery location">
+<label class="option">
+<input type="radio" name="method" value="delivery" checked> Delivery</label>
+<label class="option">
+<input type="radio" name="method" value="pickup"> Scheduled pickup</label>
+</div>
+<div class="card total">
+<strong>Total</strong>
+<strong id="total">
+</strong>
+</div>
+<button id="place-order" class="btn">Place order</button>
+<p id="cart-error" class="error" aria-live="polite">
+</p>
+</section>
+</main>
+<nav id="navigation" aria-label="Main navigation">
+</nav>
+</div>
+</body>
+</html>

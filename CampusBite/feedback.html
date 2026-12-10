@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback | CampusBite</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="common.js" defer>
+</script>
+  <script src="feedback.js" defer>
+</script>
+</head>
+<body data-page="feedback">
+<!-- Feature owner assignment: Maha Mustafa / 19011407. AI-assisted starter; review and credit actual work. -->
+<div class="app">
+<header class="page-header">
+<a class="back" href="profile.html">‹</a>
+<h1>Ratings &amp; feedback</h1>
+</header>
+<main>
+<form id="feedback-form" class="card">
+<label for="review-order">Completed order</label>
+<select id="review-order">
+<option value="">Choose an order</option>
+</select>
+<label>Rating</label>
+<div class="rating" id="rating">
+</div>
+<label for="comment">Your review</label>
+<textarea id="comment" maxlength="300" placeholder="Tell us about your meal">
+</textarea>
+<button class="btn" type="submit">Submit review</button>
+<p id="feedback-message" aria-live="polite">
+</p>
+</form>
+<h2>Recent feedback</h2>
+<div id="reviews">
+</div>
+</main>
+<nav id="navigation" aria-label="Main navigation">
+</nav>
+</div>
+</body>
+</html>

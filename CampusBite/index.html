@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | CampusBite</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="common.js" defer>
+</script>
+  <script src="home.js" defer>
+</script>
+</head>
+<body data-page="index">
+<!-- Feature owner assignment: Shared home; Khadija Ayman / 19008068. AI-assisted starter; review and credit actual work. -->
+<div class="app">
+<header class="hero">
+<a class="bell" href="notifications.html" aria-label="Notifications">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/>
+</svg>
+</a>
+<small>Deliver to</small>
+<strong id="home-address">GIU Campus</strong>
+<h1>Hungry? Order from<br>around campus.</h1>
+</header>
+<main class="home">
+<div class="search">
+<span>⌕</span>
+<input id="search" type="search" placeholder="Search for food or drinks" aria-label="Search for food or drinks">
+<button id="clear-search" class="clear" hidden aria-label="Clear search">×</button>
+</div>
+<div id="home-content">
+<div class="categories">
+<a href="category.html?type=food">
+<img src="assets/food.png" alt="">Food</a>
+<a href="category.html?type=coffee">
+<img src="assets/coffee.png" alt="">Coffee</a>
+<a href="category.html?type=desserts">
+<img src="assets/dessert.png" alt="">Desserts</a>
+</div>
+<section class="promo">
+<small>Today on campus</small>
+<h2>Loaded<br>Breakfast Menu</h2>
+<a class="btn compact" href="menu.html?restaurant=loaded">Order now</a>
+</section>
+<h2 class="section-title">Popular on campus</h2>
+<div id="popular">
+</div>
+<section class="card weather">
+<h2>Campus weather</h2>
+<p id="weather" aria-live="polite">Loading live weather…</p>
+<button id="refresh-weather" class="outline compact">Refresh weather</button>
+<small>Area forecast provided by Open-Meteo.</small>
+</section>
+</div>
+<section id="results" hidden>
+<h2>Results</h2>
+<div id="matches">
+</div>
+</section>
+</main>
+<nav id="navigation" aria-label="Main navigation">
+</nav>
+</div>
+</body>
+</html>

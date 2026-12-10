@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pickup | CampusBite</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="common.js" defer>
+</script>
+  <script src="pickup.js" defer>
+</script>
+</head>
+<body data-page="pickup">
+<!-- Feature owner assignment: Mariam Ghozy / 19001579. AI-assisted starter; review and credit actual work. -->
+<div class="app">
+<header class="page-header">
+<a class="back" href="cart.html">‹</a>
+<h1>Schedule pickup</h1>
+</header>
+<main>
+<section class="card">
+<h2>Select a pickup time</h2>
+<small>Demo availability; no real bookings are made.</small>
+<label for="pickup-date">Date</label>
+<input id="pickup-date" type="date">
+<div class="slots" id="slots">
+</div>
+<p id="pickup-error" class="error" aria-live="polite">
+</p>
+</section>
+<section class="card">
+<h2>Order summary</h2>
+<div id="pickup-summary">
+</div>
+<p id="chosen-time">No time selected</p>
+</section>
+<button id="confirm" class="btn">Confirm order</button>
+</main>
+<nav id="navigation" aria-label="Main navigation">
+</nav>
+</div>
+</body>
+</html>
