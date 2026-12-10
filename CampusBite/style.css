@@ -10,3 +10,15 @@ body.dark{--bg:#1b1013;--card:#2b191e;--text:#f6e9ed;--muted:#c7b4bc;--line:#543
 input:not([type=radio]):not([type=checkbox]),select,textarea{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:10px;padding:12px;margin:6px 0 10px}.search input{width:auto;border:none;background:white;color:#2b1b20;margin:0}.option{display:flex;align-items:center;gap:8px;padding:6px 0;color:var(--text)}.total{display:flex;justify-content:space-between}.empty{text-align:center;padding:64px 14px 16px}.empty img{width:80px;border-radius:20px}.error{color:var(--accent);font-weight:bold}.avatar{background:var(--yellow);color:#30121a;width:64px;height:64px;display:grid;place-items:center;border-radius:50%;font-size:26px;font-weight:bold}.status{padding:15px;background:var(--yellow);color:#32141a;border-radius:16px;margin-bottom:14px}.status small{color:#4e2c11}.status h2{font-size:24px;margin:0}.step{display:flex;align-items:center;gap:12px;margin:14px 0}.dot{display:grid;place-items:center;width:30px;height:30px;background:#e7ccd2;color:#fff;border-radius:50%;flex:none}.dot.done{background:var(--red)}.slots,.rating{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.slots button,.rating button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:10px}.slots button.selected,.rating button.selected{background:var(--red);color:white}.slots button:disabled{opacity:.45;cursor:not-allowed}.weather small{margin-top:8px}.filter{display:flex;align-items:center;gap:8px}.review{white-space:pre-wrap;overflow-wrap:anywhere}.history-row{border-bottom:1px solid var(--line);padding:10px 0}.search input:focus{outline:0}.search:focus-within{outline:2px solid var(--yellow)}
 @media(min-width:650px){.app{border-inline:1px solid var(--line)}.hero h1{font-size:30px}.categories{justify-content:space-around}}@media(max-width:350px){main{padding:14px}.meal{gap:7px;padding:9px}.meal img{width:48px;height:48px}.quantity{gap:4px}.plus,.minus{width:36px;height:38px}}
 .meal-details{font-size:12px;color:var(--muted);margin:2px 0}.meal-details summary{cursor:pointer}.weather{margin-top:20px}
+button {
+    transition: transform 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+button:focus-visible {
+    outline: 3px solid #ff9800;
+    outline-offset: 3px;
+}
