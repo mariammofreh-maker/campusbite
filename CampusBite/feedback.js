@@ -12,6 +12,11 @@ $('feedback-form').addEventListener('submit',e=>{
   e.preventDefault();
   const order=$('review-order').value;const comment=$('comment').value.trim();
   if(!order){$('feedback-message').textContent='Please choose a completed order.';return;}
+  if(comment.length < 10){
+    $('feedback-message').textContent =
+    'Please write a review of at least 10 characters.';
+    return;
+}
   if(!rating){$('feedback-message').textContent='Please select a rating.';return;}
   if(!comment){$('feedback-message').textContent='Please enter a comment.';return;}
   save('reviews',[{order,rating,comment},...read('reviews',[])]);
