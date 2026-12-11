@@ -25,7 +25,15 @@ function read(key, fallback) {
   try { return JSON.parse(localStorage.getItem('cb-'+key)) ?? fallback; }
   catch { return fallback; }
 }
-function save(key,value) { localStorage.setItem('cb-'+key,JSON.stringify(value)); }
+function save(key, value) {
+    try {
+        localStorage.setItem('cb-' + key, JSON.stringify(value));
+    } catch (error) {
+        console.error('Unable to save data:', error);
+        alert('Unable to save your changes. Please try again.');
+        throw error;
+    }
+}
 function text(value) { // Escape any dynamic text before inserting into HTML.
   return String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
