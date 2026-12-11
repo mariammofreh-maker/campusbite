@@ -11,7 +11,15 @@ bindQuantity($('cart-items'),render);render();
 $('place-order').addEventListener('click',()=>{
   if(!count())return;
   const address=$('address').value.trim();
-  const method=document.querySelector('input[name=method]:checked').value;
+const selectedMethod = document.querySelector('input[name=method]:checked');
+
+if (!selectedMethod) {
+    $('cart-error').textContent = 'Please select delivery or pickup.';
+    return;
+}
+
+const method = selectedMethod.value;
+$('cart-error').textContent = '';
   if(method==='delivery'&&!address){$('cart-error').textContent='Please enter a delivery location.';return;}
   if(address)save('address',address);
   if(method==='pickup'){location.href='pickup.html';return;}
