@@ -10,6 +10,13 @@ function search(){
 }
 $('search').addEventListener('input',search);
 $('clear-search').addEventListener('click',()=>{$('search').value='';search();$('search').focus();});
+$('search').addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        $('search').value = '';
+        search();
+        $('search').focus();
+    }
+});
 // Live API: Open-Meteo. Coordinates approximate the Cairo / new capital area.
 const endpoint='https://api.open-meteo.com/v1/forecast?latitude=30.02&longitude=31.74&current=temperature_2m,wind_speed_10m&timezone=Africa%2FCairo';
 async function loadWeather(){
